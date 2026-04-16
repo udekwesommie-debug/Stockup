@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StockUp — Hero Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', sans-serif; margin: 0; padding: 0; background: white; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════
+     HERO SECTION
+════════════════════════════════════════════════════════ -->
+<section class="relative w-full min-h-screen overflow-hidden bg-white">
+
+  <!-- Background blob -->
+  <div style="
+    position:absolute; inset:0; pointer-events:none;
+    background: radial-gradient(ellipse 130% 90% at 65% -5%, #c8e6c0 0%, #e8f5e1 42%, transparent 68%);
+  "></div>
+
+  <!-- ── Navbar ─────────────────────────────────── -->
+  <nav style="position:relative;z-index:10;padding:28px 64px 0;">
+    <!-- Inline logo SVG -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 44" fill="none" height="40">
+      <circle cx="18" cy="22" r="16" fill="#76C242"/>
+      <path d="M12 28 C12 20 18 14 26 14 C26 22 20 28 12 28Z" fill="#00331C"/>
+      <line x1="18" y1="28" x2="18" y2="20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      <text x="42" y="30" font-family="Inter,sans-serif" font-weight="800" font-size="22" fill="#00331C">Stock</text>
+      <text x="107" y="30" font-family="Inter,sans-serif" font-weight="800" font-size="22" fill="#76C242">Up</text>
+    </svg>
+  </nav>
+
+  <!-- ── Hero Body ───────────────────────────────── -->
+  <div style="
+    position:relative; z-index:10;
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; gap: 40px;
+    padding: 60px 64px 80px;
+  ">
+
+    <!-- LEFT: Text + Buttons -->
+    <div style="flex:1; display:flex; flex-direction:column; gap:24px;">
+
+      <h1 style="
+        font-size: clamp(2.4rem, 4vw, 3.75rem);
+        font-weight: 900;
+        line-height: 1.12;
+        letter-spacing: -0.02em;
+        color: #00331C;
+        margin: 0;
+      ">
+        The Revolution<br>of Food Distribution
+      </h1>
+
+      <p style="
+        max-width: 440px;
+        font-size: 1.05rem;
+        line-height: 1.7;
+        color: #4a5568;
+        margin: 0;
+      ">
+        Bringing the local market closer to the people — browse thousands of
+        food options, compare prices, and get the best deals without the
+        market stress.
+      </p>
+
+      <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:8px;">
+
+        <!-- Playstore button -->
+        <a href="#" style="
+          display:inline-flex; align-items:center; gap:8px;
+          background:#76C242; color:white;
+          padding: 13px 22px;
+          border-radius: 10px;
+          font-size: 0.92rem;
+          font-weight: 600;
+          text-decoration: none;
+          transition: opacity 0.2s;
+        ">
+          <svg viewBox="0 0 24 24" fill="currentColor" height="18" width="18" style="flex-shrink:0">
+            <path d="M3.18 23.76A1.99 1.99 0 0 1 2 22V2c0-.75.43-1.41 1.18-1.76L13.29 12 3.18 23.76zM15.46 9.73l-2.3-2.3L4.63.94A1.99 1.99 0 0 1 6 .5c.36 0 .72.1 1.04.3l11.17 6.44-2.75 2.49zM20.5 12c0 .52-.26 1.01-.71 1.28l-2.61 1.5-2.67-2.78 2.67-2.78 2.61 1.5c.45.27.71.76.71 1.28zM4.63 23.06l8.53-8.49 2.3-2.3 2.75 2.49L7.04 21.2A2.03 2.03 0 0 1 6 21.5c-.49 0-.96-.16-1.37-.44z"/>
+          </svg>
+          Download on Playstore
+        </a>
+
+        <!-- iOS button -->
+        <a href="#" style="
+          display:inline-flex; align-items:center; gap:8px;
+          background:#76C242; color:white;
+          padding: 13px 22px;
+          border-radius: 10px;
+          font-size: 0.92rem;
+          font-weight: 600;
+          text-decoration: none;
+        ">
+          <svg viewBox="0 0 24 24" fill="currentColor" height="18" width="18" style="flex-shrink:0">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+          </svg>
+          Download on iOS
+        </a>
+
+      </div>
+    </div>
+
+    <!-- RIGHT: Phone in circle -->
+    <div style="flex:1; display:flex; justify-content:flex-end; align-items:center;">
+      <div style="position:relative;">
+
+        <!-- Circle bg -->
+        <div style="
+          width: 480px; height: 480px;
+          background: #CAE2C8;
+          border-radius: 50%;
+          display:flex; align-items:center; justify-content:center;
+          position:relative;
+        ">
+
+          <!-- Phone mockup SVG inline -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 440"
+               style="height:400px; width:auto; position:relative; z-index:2; filter:drop-shadow(0 20px 40px rgba(0,0,0,0.18));">
+            <rect x="10" y="0" width="200" height="440" rx="32" fill="#1a1a1a"/>
+            <rect x="18" y="10" width="184" height="420" rx="26" fill="#f8f8f8"/>
+            <rect x="24" y="40" width="172" height="350" rx="4" fill="#e8f5e1"/>
+            <rect x="80" y="12" width="60" height="18" rx="9" fill="#333"/>
+            <!-- Status bar -->
+            <rect x="34" y="52" width="152" height="36" rx="6" fill="#76C242"/>
+            <text x="110" y="76" font-family="Inter,sans-serif" font-weight="700" font-size="13" fill="white" text-anchor="middle">StockUp</text>
+            <!-- Product grid -->
+            <rect x="34" y="100" width="68" height="68" rx="8" fill="#cae2c8"/>
+            <rect x="114" y="100" width="68" height="68" rx="8" fill="#cae2c8"/>
+            <rect x="34" y="178" width="68" height="68" rx="8" fill="#cae2c8"/>
+            <rect x="114" y="178" width="68" height="68" rx="8" fill="#cae2c8"/>
+            <!-- Veg icons placeholder -->
+            <circle cx="68" cy="134" r="20" fill="#76C242" opacity="0.5"/>
+            <circle cx="148" cy="134" r="20" fill="#e74c3c" opacity="0.5"/>
+            <circle cx="68" cy="212" r="20" fill="#f39c12" opacity="0.5"/>
+            <circle cx="148" cy="212" r="20" fill="#9b59b6" opacity="0.5"/>
+            <!-- Price tags -->
+            <rect x="34" y="258" width="152" height="14" rx="3" fill="#ddd"/>
+            <rect x="34" y="280" width="100" height="14" rx="3" fill="#ddd"/>
+            <rect x="34" y="302" width="130" height="14" rx="3" fill="#ddd"/>
+            <!-- Bottom nav -->
+            <rect x="18" y="360" width="184" height="50" rx="0" fill="white"/>
+            <line x1="18" x2="202" y1="360" y2="360" stroke="#eee" stroke-width="1"/>
+            <rect x="85" y="400" width="50" height="5" rx="2.5" fill="#ccc"/>
+          </svg>
+
+          <!-- Groceries basket overlay -->
+          <div style="
+            position:absolute;
+            bottom: -20px; right: -20px;
+            z-index: 3;
+            filter: drop-shadow(0 12px 24px rgba(0,0,0,0.2));
+          ">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" style="width:160px;height:160px;">
+              <ellipse cx="90" cy="130" rx="70" ry="30" fill="#c8a96e"/>
+              <path d="M20 130 Q20 160 90 165 Q160 160 160 130" fill="#b8923c"/>
+              <path d="M55 130 Q55 80 90 75 Q125 80 125 130" fill="none" stroke="#8B6914" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="70" cy="115" r="18" fill="#e74c3c"/>
+              <path d="M66 100 Q70 94 74 100" fill="none" stroke="#27ae60" stroke-width="3" stroke-linecap="round"/>
+              <path d="M100 125 L115 95 L108 125" fill="#e67e22"/>
+              <path d="M108 95 Q112 88 116 95" fill="#27ae60"/>
+              <circle cx="55" cy="105" r="12" fill="#27ae60"/>
+              <circle cx="67" cy="99" r="10" fill="#2ecc71"/>
+              <rect x="58" y="114" width="6" height="12" fill="#27ae60"/>
+              <ellipse cx="130" cy="115" rx="14" ry="12" fill="#f5f5dc"/>
+            </svg>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
