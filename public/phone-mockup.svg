@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 440">
+  <!-- Phone body -->
+  <rect x="10" y="0" width="200" height="440" rx="32" ry="32" fill="#1a1a1a"/>
+  <rect x="18" y="10" width="184" height="420" rx="26" ry="26" fill="#f8f8f8"/>
+  <!-- Screen -->
+  <rect x="24" y="40" width="172" height="350" rx="4" ry="4" fill="#e8f5e1"/>
+  <!-- Notch -->
+  <rect x="80" y="12" width="60" height="18" rx="9" fill="#333"/>
+  <!-- App UI hint -->
+  <rect x="34" y="52" width="152" height="40" rx="6" fill="#76C242"/>
+  <rect x="34" y="104" width="70" height="70" rx="8" fill="#cae2c8"/>
+  <rect x="114" y="104" width="70" height="70" rx="8" fill="#cae2c8"/>
+  <rect x="34" y="184" width="70" height="70" rx="8" fill="#cae2c8"/>
+  <rect x="114" y="184" width="70" height="70" rx="8" fill="#cae2c8"/>
+  <rect x="34" y="270" width="152" height="16" rx="4" fill="#ddd"/>
+  <rect x="34" y="296" width="110" height="16" rx="4" fill="#ddd"/>
+  <!-- Home indicator -->
+  <rect x="85" y="400" width="50" height="5" rx="2.5" fill="#ccc"/>
+</svg>

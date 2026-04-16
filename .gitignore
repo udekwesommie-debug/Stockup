@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+out/
+
+# generated
+next-env.d.ts
+
+# misc
+.DS_Store
+*.pem
+.env*
+!.env.example
